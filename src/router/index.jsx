@@ -1,5 +1,6 @@
 import { Navigate, Route, Routes } from "react-router-dom"
 import AppLayout from '@/layouts/AppLayout'
+import ProtectedRoute from "./ProtectedRoute"
 import DashboardPage from '@/pages/DashboardPage'
 import TaskPage from '@/page/TaskPage'
 import CoursePage from '@/page/CoursePage'
@@ -12,7 +13,11 @@ export function AppRouter() {
   return (
     <Routes>
       <Route path="/login" element={<LoginPage />} />
-      <Route path="/" element={<AppLayout />}>
+      <Route path="/" element={
+        <ProtectedRoute>
+          <AppLayout />
+        </ProtectedRoute>
+      }>
         <Route index element={<DashboardPage />} />
         <Route path="tasks" element={<TaskPage />} />
         <Route path="courses" element={<CoursePage />} />

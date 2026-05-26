@@ -126,3 +126,43 @@ body {
   place-items: center;
   padding: 24px;
 }
+
+.auth-form {
+  width: min(360px, 100%);
+  display: grid;
+  gap: 14px;
+}
+
+.auth-form input,
+.auth-form button,
+.field,
+.search-input {
+  width: 100%;
+  border: 1px solid var(--border);
+  padding: 11px 12px;
+}
+
+.auth-form button,
+.primary-button {
+  background: var(--primary);
+  color: #fff;
+  border: 0;
+}
+
+.form-error {
+  color: var(--danger);
+}
+
+.link-button {
+  width: auto;
+  background: transparent;
+  color: var(--primary);
+  border: 0;
+  padding: 0;
+}
+
+.header-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
