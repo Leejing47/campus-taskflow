@@ -44,3 +44,85 @@ body {
   color: var(--muted);
   line-height: 1.8;
 }
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+}
+
+.sidebar {
+  padding: 24px;
+  background: #111827;
+  color: #fff;
+}
+
+.sidebar h2 {
+  margin-bottom: 24px;
+}
+
+.sidebar nav {
+  display: grid;
+  gap: 8px;
+}
+
+.sidebar a {
+  padding: 12px 14px;
+  border-radius: 8px;
+  color: #cbd5e1;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  background: #2563eb;
+  color: #fff;
+}
+
+.app-main {
+  min-width: 0;
+}
+
+.header {
+  height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+}
+
+.header h1 {
+  font-size: 22px;
+}
+
+.header p {
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.user-chip {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: var(--primary);
+}
+
+.page-container {
+  padding: 32px;
+}
+
+.page-card,
+.auth-paner {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
