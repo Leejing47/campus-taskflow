@@ -7,9 +7,12 @@
     "doc": "docs",
     "test": "tests"
   },
+  "homepage": "https://Leejing47.github.io/campus-taskflow",
   "scripts": {
     "dev": "webpack serve --mode development",
-    "build": "webpack --mode production"
+    "build": "webpack --mode production",
+    "server": "json-server --watch src/mocks/db.json --port 3001",
+    "deploy": "gh-pages -d dist"
   },
   "keywords": [
     "react",
@@ -21,6 +24,7 @@
   "license": "MIT",
   "dependencies": {
     "axios": "^1.16.1",
+    "marked": "^18.0.4",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
     "react-router-dom": "^7.15.1"
@@ -31,7 +35,9 @@
     "@babel/preset-react": "^7.29.7",
     "babel-loader": "^10.1.1",
     "css-loader": "^7.1.4",
+    "gh-pages": "^6.3.0",
     "html-webpack-plugin": "^5.6.7",
+    "json-server": "^1.0.0-beta.15",
     "style-loader": "^4.0.0",
     "webpack": "^5.107.2",
     "webpack-cli": "^7.0.2",

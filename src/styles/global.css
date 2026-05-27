@@ -44,3 +44,549 @@ body {
   color: var(--muted);
   line-height: 1.8;
 }
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+}
+
+.sidebar {
+  padding: 24px;
+  background: #111827;
+  color: #fff;
+}
+
+.sidebar h2 {
+  margin-bottom: 24px;
+}
+
+.sidebar nav {
+  display: grid;
+  gap: 8px;
+}
+
+.sidebar a {
+  padding: 12px 14px;
+  border-radius: 8px;
+  color: #cbd5e1;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  background: #2563eb;
+  color: #fff;
+}
+
+.app-main {
+  min-width: 0;
+}
+
+.header {
+  height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+}
+
+.header h1 {
+  font-size: 22px;
+}
+
+.header p {
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.user-chip {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: var(--primary);
+}
+
+.page-container {
+  padding: 32px;
+}
+
+.page-card,
+.auth-paner {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.auth-form {
+  width: min(360px, 100%);
+  display: grid;
+  gap: 14px;
+}
+
+.auth-form input,
+.auth-form button,
+.field,
+.search-input {
+  width: 100%;
+  border: 1px solid var(--border);
+  padding: 11px 12px;
+}
+
+.auth-form button,
+.primary-button {
+  background: var(--primary);
+  color: #fff;
+  border: 0;
+}
+
+.form-error {
+  color: var(--danger);
+}
+
+.link-button {
+  width: auto;
+  background: transparent;
+  color: var(--primary);
+  border: 0;
+  padding: 0;
+}
+
+.header-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dashboard {
+  display: grid;
+  gap: 24px;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minman(0, 1fr));
+  gap: 16px;
+}
+
+.stat-card {
+  padding: 20px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid var(--border);
+}
+
+.stat-card span {
+  color: var(--muted);
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.list {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.list-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.progress {
+  height: 12px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 16px 0;
+}
+
+.progress div {
+  height: 100%;
+  background: var(--success);
+}
+
+.page-stack,
+.task-list {
+  display: grid;
+  gap: 16px;
+}
+
+.task-form,
+.toolbar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.task-form textarea {
+  grid-column: span 3;
+}
+
+.task-form input,
+.task-form select,
+.task-form textarea,
+.toolbar input,
+.toolbar select {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.task-form button,
+.row-actions button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: var(--primary);
+  color: #fff;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.task-item p {
+  color: var(--muted);
+  margin: 8px 0;
+}
+
+.row-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.danger-button {
+  background: var(--danger) !important;
+}
+
+.mini-stats {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+  color: var(--muted);
+}
+
+.empty {
+  padding: 24px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.course-form {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.course-form input,
+.course-form select {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.course-form button,
+.course-card button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px;
+  background: var(--primary);
+  color: #fff;
+}
+
+.course-table {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(140px, 1fr));
+  gap: 12px;
+  overflow-x: auto;
+}
+
+.course-column {
+  min-height: 360px;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.course-card {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #eef2ff;
+}
+
+.course-card p {
+  color: var(--muted);
+  margin: 6px 0;
+}
+
+.note-editor {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.note-editor input,
+.note-editor textarea {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.note-editor textarea {
+  min-height: 160px;
+}
+
+.note-editor button,
+.note-item button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px;
+  background: var(--primary);
+  color: #fff;
+}
+
+.note-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+}
+
+.note-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.note-item {
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.note-item.active {
+  border-color: var(--primary);
+  background: #eff6ff;
+}
+
+.note-preview {
+  line-height: 1.8;
+}
+
+.file-uploader {
+  display: grid;
+  grid-template-columns: 1fr 160px 1fr 120px;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.file-uploader input,
+.file-uploader select {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.file-uploader button,
+.file-card button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px;
+  background: var(--primary);
+  color: #fff;
+}
+
+.file-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.file-card {
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.file-card span {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.file-card p {
+  color: var(--muted);
+  margin: 8px 0;
+}
+
+.message-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.message-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.message-item.unread {
+  border-left: 4px solid var(--primary);
+}
+
+.message-item.read {
+  opacity: 0.7;
+}
+
+.message-item p {
+  color: var(--muted);
+  margin: 8px 0;
+}
+
+.message-item button,
+.toolbar button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-ghost {
+  background: #eef2ff;
+  color: var(--primary);
+}
+
+.modal-mask {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(15, 23, 42, 0.45);
+}
+
+.modal {
+  width: min(520px, calc(100vw - 32px));
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.modal header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+@media (max-width:1100px) {
+  .stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .two-column,
+  .note-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .task-form,
+  .course-form,
+  .file-uploader,
+  .toolbar {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .task-form textarea {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width:760px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 14px;
+  }
+
+  .sidebar nav {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .header {
+    height: auto;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding: 18px;
+  }
+
+  .page-container {
+    padding: 18px;
+  }
+
+  .stat-grid,
+  .task-form,
+  .course-form,
+  .file-uploader,
+  .toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .task-form textarea {
+    grid-column: auto;
+  }
+
+  .task-item,
+  .message-item {
+    flex-direction: column;
+  }
+}
