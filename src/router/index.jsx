@@ -2,12 +2,12 @@ import { Navigate, Route, Routes } from "react-router-dom"
 import AppLayout from '@/layouts/AppLayout'
 import ProtectedRoute from "./ProtectedRoute"
 import DashboardPage from '@/pages/DashboardPage'
-import TaskPage from '@/page/TaskPage'
-import CoursePage from '@/page/CoursePage'
-import NotePage from '@/page/NotePage'
-import FilePage from '@/page/FilePage'
-import MessagePage from '@/page/MessagePage'
-import LoginPage from '@/page/LoginPage'
+import TaskPage from '@/pages/TaskPage'
+import CoursePage from '@/pages/CoursePage'
+import NotePage from '@/pages/NotePage'
+import FilePage from '@/pages/FilePage'
+import MessagePage from '@/pages/MessagePage'
+import LoginPage from '@/pages/LoginPage'
 
 export function AppRouter() {
   return (
