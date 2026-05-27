@@ -447,3 +447,41 @@ body {
   color: var(--muted);
   margin: 8px 0;
 }
+
+.message-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.message-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.message-item.unread {
+  border-left: 4px solid var(--primary);
+}
+
+.message-item.read {
+  opacity: 0.7;
+}
+
+.message-item p {
+  color: var(--muted);
+  margin: 8px 0;
+}
+
+.message-item button,
+.toolbar button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: var(--primary);
+  color: #fff;
+}
