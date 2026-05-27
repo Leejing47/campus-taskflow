@@ -1,0 +1,36 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "完成 React 路由练习",
+      "description": "梳理页面结构和路由配置",
+      "priority": "high",
+      "status": "todo",
+      "deadline": "2026-06-01",
+      "createdAt": "2026-05-27"
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "name": "前端工程化",
+      "teacher": "张老师",
+      "weekday": "Wednesday",
+      "startTime": "10:00",
+      "endTime": "11:40",
+      "location": "致腾楼 325"
+    }
+  ],
+  "notes": [
+    {
+      "id": 1,
+      "title": "React Hooks 笔记",
+      "content": "useState 用于组件状态，useEffect 用于副作用",
+      "tags": [
+        "React",
+        "Hooks"
+      ],
+      "createdAt": "2026-05-27"
+    }
+  ]
+}
