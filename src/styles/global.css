@@ -296,3 +296,53 @@ body {
   text-align: center;
   color: var(--muted);
 }
+
+.course-form {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.course-form input,
+.course-form select {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.course-form button,
+.course-card button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px;
+  background: var(--primary);
+  color: #fff;
+}
+
+.course-table {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(140px, 1fr));
+  gap: 12px;
+  overflow-x: auto;
+}
+
+.course-column {
+  min-height: 360px;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.course-card {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #eef2ff;
+}
+
+.course-card p {
+  color: var(--muted);
+  margin: 6px 0;
+}
