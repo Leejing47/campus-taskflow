@@ -9,7 +9,7 @@ request.interceptors.request.use(config => {
   return config
 })
 
-request.interceptors.response.clear.use(
+request.interceptors.response.use(
   (response) => response.data,
   (error) => {
     const message = error.response?.data?.message || error.message || "请求失败"
