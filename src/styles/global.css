@@ -221,3 +221,78 @@ body {
   height: 100%;
   background: var(--success);
 }
+
+.page-stack,
+.task-list {
+  display: grid;
+  gap: 16px;
+}
+
+.task-form,
+.toolbar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.task-form textarea {
+  grid-column: span 3;
+}
+
+.task-form input,
+.task-form select,
+.task-form textarea,
+.toolbar input,
+.toolbar select {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.task-form button,
+.row-actions button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: var(--primary);
+  color: #fff;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.task-item p {
+  color: var(--muted);
+  margin: 8px 0;
+}
+
+.row-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.danger-button {
+  background: var(--danger) !important;
+}
+
+.mini-stats {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+  color: var(--muted);
+}
+
+.empty {
+  padding: 24px;
+  text-align: center;
+  color: var(--muted);
+}
