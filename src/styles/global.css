@@ -400,3 +400,50 @@ body {
 .note-preview {
   line-height: 1.8;
 }
+
+.file-uploader {
+  display: grid;
+  grid-template-columns: 1fr 160px 1fr 120px;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.file-uploader input,
+.file-uploader select {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.file-uploader button,
+.file-card button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px;
+  background: var(--primary);
+  color: #fff;
+}
+
+.file-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.file-card {
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.file-card span {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.file-card p {
+  color: var(--muted);
+  margin: 8px 0;
+}
