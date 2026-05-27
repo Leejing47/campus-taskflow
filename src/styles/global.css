@@ -346,3 +346,57 @@ body {
   color: var(--muted);
   margin: 6px 0;
 }
+
+.note-editor {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.note-editor input,
+.note-editor textarea {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.note-editor textarea {
+  min-height: 160px;
+}
+
+.note-editor button,
+.note-item button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px;
+  background: var(--primary);
+  color: #fff;
+}
+
+.note-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+}
+
+.note-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.note-item {
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.note-item.active {
+  border-color: var(--primary);
+  background: #eff6ff;
+}
+
+.note-preview {
+  line-height: 1.8;
+}
